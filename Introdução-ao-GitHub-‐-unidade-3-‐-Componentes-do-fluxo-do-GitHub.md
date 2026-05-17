@@ -34,3 +34,21 @@ Em seguida, examine os comentários e faça as atualizações necessárias com b
 Por fim, quando terminar suas mudanças, receba aprovação e mescle o a solicitação de pull na ramificação principal.
 
 Depois disso, exclua a ramificação para manter seu repositório limpo e evitar o uso de ramificações desatualizadas.
+
+
+
+*********************************************************************
+
+🔀 Pull Requests (PR)
+
+Um pull request é o mecanismo usado para sinalizar que os commits de um branch estão prontos para ser mesclados em outro branch.
+
+O membro da equipe que submete o PR pede a um ou mais revisores que verifiquem o código e aprovem o merge. Esses revisores têm a oportunidade de comentar as alterações, adicionar as suas próprias, ou usar o pull request para discussão adicional. 
+
+Pontos importantes sobre PRs:
+
+Quando você cria um pull request, inclua um resumo das alterações e qual problema elas resolvem.
+
+Alguns repositórios exigem uma revisão aprovada antes que pull requests possam ser mesclados. Se quiser feedback antecipado antes de concluir suas alterações, você pode marcar seu pull request como rascunho (Draft).
+
+Após o merge, o GitHub retém o histórico de comentários e commits no pull request para ajudar futuros colaboradores a entenderem as alterações. 
